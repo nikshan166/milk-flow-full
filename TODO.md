@@ -1,0 +1,4 @@
+- [ ] Update admin_payments.html: add high-level Scanner section/panel
+- [ ] For each pending payment: add "Show Scanner / QR" button
+- [ ] On click: call GET /api/payment/<transaction_id>/scan and render qr_image + payment details
+- [ ] (Confirm) No backend changes required; verify customer flow already opens scanner for gpay/phonepay

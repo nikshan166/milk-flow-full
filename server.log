@@ -1,0 +1,3 @@
+MongoDB connected at mongodb://localhost:27017/ using database "milkflow"
+ * Serving Flask app 'app'
+ * Debug mode: off
